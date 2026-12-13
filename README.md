@@ -2,7 +2,7 @@
 
 EDA of 4,269 used-car listings from 12 Indian cities. The goal is to understand the data and find patterns **before any modelling**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/used-car-eda/blob/main/EDA_used_car_listings.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/littlepasluv/used-car-eda/blob/main/EDA_used_car_listings.ipynb)
 
 ## Dataset
 - **File:** `used_car_listings.csv` (13 columns, 4,269 rows). Column meanings are in `data_dictionary.csv`.
